@@ -60,6 +60,13 @@ I'm a final-year B.Tech CSE student at **Sri Indu College of Engineering and Tec
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
+### AI & Development Tools
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=flat&logo=google&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat&logo=google&logoColor=white)
+
 ---
 
 ## 🚀 Featured Projects
@@ -74,18 +81,7 @@ A frontend project focused on recreating an e-commerce interface while applying 
 
 An interactive CSS learning and development platform featuring 10 playground modules with real-time visual previews and dynamic CSS code generation.
 
-**Key Features:**
-
-- 10 interactive CSS playground modules.
-- Real-time visual previews and CSS code generation.
-- Responsive viewport simulation.
-- Customizable presets and fullscreen editing.
-- Educational guides and syntax highlighting.
-- HTML and CSS code export.
-
 **Tech Stack:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Vite
-
-[View Repository](https://github.com/reader-4567/CssPlayground)
 
 ### 👨‍💻 GitHub Profile Viewer
 
@@ -103,7 +99,6 @@ A web application that allows users to explore GitHub profiles by entering a use
 
 - Data Structures and Algorithms using Python
 - React.js and Modern Frontend Development
-- Django and Backend Development
 - SQL and Database Management
 - Clean and Maintainable Code
 
@@ -117,7 +112,7 @@ A web application that allows users to explore GitHub profiles by entering a use
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - Vector Databases
-- Generative AI Application Development
+- Generative AI Tools
 
 ### Career Development
 
