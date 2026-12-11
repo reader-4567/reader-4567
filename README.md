@@ -61,12 +61,11 @@ practising core web development concepts.
 
 -   **Tech:** HTML, CSS, JavaScript
 
-### 🎮 Tic-Tac-Toe
+### 🎮 Style Lab - Interactive CSS Playground
 
-A simple interactive game project built to practise programming logic
-and user interaction.
+Developed an interactive CSS learning and development platform featuring 10 playground modules with real-time visual previews and dynamic CSS code generation.
 
--   **Tech:** HTML, CSS, JavaScript
+-   **Tech:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS
 
 ### 👨‍💻 GitHub Profile Viewer
 
