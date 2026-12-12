@@ -13,10 +13,9 @@ I'm a final-year B.Tech CSE student at **Sri Indu College of Engineering and Tec
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing **B.Tech in Computer Science and Engineering**.
-- 💻 Interested in **Software Development, Web Technologies, Artificial Intelligence, Machine Learning, and Cybersecurity**.
+- 💻 Interested in **Software Development, Web Technologies, Artificial Intelligence, Machine Learning**.
 - 🧠 Practising **Data Structures and Algorithms** and strengthening my problem-solving skills.
 - 🛠️ Enjoy developing interactive and practical applications using modern technologies.
-- 🤖 Exploring **Machine Learning, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG)**.
 - 🌱 Continuously improving my skills in frontend development, backend development, and database management.
 - 🤝 Open to internships, entry-level opportunities, and collaborative projects.
 
@@ -30,13 +29,6 @@ I'm a final-year B.Tech CSE student at **Sri Indu College of Engineering and Tec
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-### Python ML Libraries
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 
 ### Frontend Development
 
@@ -101,18 +93,6 @@ A web application that allows users to explore GitHub profiles by entering a use
 - React.js and Modern Frontend Development
 - SQL and Database Management
 - Clean and Maintainable Code
-
-### Artificial Intelligence & Machine Learning
-
-- Machine Learning Fundamentals
-- NumPy — Numerical Computing
-- pandas — Data Analysis and Manipulation
-- Matplotlib — Data Visualization
-- scikit-learn — Machine Learning
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Vector Databases
-- Generative AI Tools
 
 ### Career Development
 
